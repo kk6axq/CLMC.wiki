@@ -1,0 +1,3 @@
+This project was completed as an Honors Enrichment Contract for my EGR101 class at Arizona State University. The project purpose was to design, test, and construct a closed loop motor controller, consisting of a microcontroller, bidirectional motor controller, DC brushed motor, and positioning sensor. The final goal of this project was to have a device that can be connected to a motor and positioning sensor, to control and report position, velocity, and acceleration. 
+
+The project consists of two main components, the hardware and the software. See the pages on the sidebar for more information.
