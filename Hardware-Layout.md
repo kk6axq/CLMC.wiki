@@ -1,0 +1,9 @@
+The board is organized into three sections, the microcontroller, the motor controller, and the power modules.
+## Microcontroller
+The heart of the board is an ATMega328p, the same microcontroller used in the Arduino Uno style boards, clocked at 16MHz. It runs the Arduino bootloader, and is connected to the motor controller, motor output, I2C, and ICSP ports. Additionally there is a signal LED connected to PB5, which corresponds with pin 13 within the Arduino environment. 
+
+## Motor Controller
+The motor controller is a VNH5019. I used a breakout board for the IC, available for ~$12 on Amazon. The cost of the breakout board was cheaper for me than integrating the VNH5019 and associated components into my PCB design. The motor controller has current feedback, reverse voltage protection, and 12A continuous and 20A peak current.
+
+## Power
+The board is designed to pull power from the motor's power supply. The input voltage connector immediately connects through pads designed to fit a fuse holder, however it is bypassed as the holes were too small in the most recent board design. Given the constraints of the board, the input supply should be fused at 10 or 20 amps, depending on motor selection. The microcontroller side uses a LM7805 regulator to convert the nominal 12V into 5V, which also powers the encoder. The output of the voltage regulator is run through a resettable fuse which will trigger is 1000mA is drawn for 0.8 seconds. The normal current limit of the resettable fuse is 500ma, which is well below the current draw of the device, allowing higher current encoders or accessories to be connected.
