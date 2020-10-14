@@ -37,3 +37,14 @@ Part numbers are for Digikey
 
 Total price: $23.35
 
+## Enclosure
+
+|Part|Quantity|Price|
+|-|-|-|-|-|
+|PLA Filament|~23g|$1.84|
+|M3x6mm screws|4|$0.20|
+|M3 brass insert nuts|4|$0.34|
+|1/8" Acrylic|~6"x8" sheet|$1|
+
+Total price: $3.24
+I used this [screw assortment](https://www.amazon.com/gp/product/B07CYNKLT2/), and this [insert nut](https://www.amazon.com/gp/product/B00Y20YLKY/) as the hardware for this project.
