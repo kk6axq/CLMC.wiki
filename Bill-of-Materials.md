@@ -40,7 +40,7 @@ Total price: $23.35
 ## Enclosure
 
 |Part|Quantity|Price|
-|-|-|-|-|-|
+|-|-|-|
 |PLA Filament|~23g|$1.84|
 |M3x6mm screws|4|$0.20|
 |M3 brass insert nuts|4|$0.34|
