@@ -10,6 +10,7 @@ The base is 3D printed out of PLA. I printed it on a Creality CR-10 with 0.2mm l
 The outer holes are sized to clear an M3 screw, and are positioned in a square with 100mm sides, measured from the center of each hole. 
 
 **Base drawing:**
+
 ![Hole Pattern](https://github.com/kk6axq/CLMC/raw/master/media/Hole%20Pattern.PNG)
 ### Top
 The top is constructed out of five parts laser cut out of 1/8" acrylic. Each piece has text labeling the pinouts of the various ports and the pieces all slot together using finger joints. I used some acrylic cement to glue them together. The fit was fairly snug, so no additional fasteners were needed to keep the lid on the base for my application. If needed, some tape could be added to the inside of the edge to make the fit tighter, although it is important to keep the lid removable, in case the ATMega328p ever needs to be removed.
