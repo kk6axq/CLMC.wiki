@@ -8,7 +8,7 @@ The enclosure is made up of two parts, a 3D printed base piece, and a laser cut 
 The base is 3D printed out of PLA. I printed it on a Creality CR-10 with 0.2mm layer height and 20% infill. The PCB sits in the center, and is screwed onto the piece via M3 screws and four insert nuts, which were glued into their respective holes. The PCB holes are positioned in a square with 68mm sides and a 5.5mm hole size. For the nuts I used, this was a bit large, so I had to glue the nuts in, rather than friction fitting them. The PCB is lifted 5mm from the surface of the piece to allow for clearance of the wires I had to add for the UART interface, so the height could be reduced in version 2.
 
 The outer holes are sized to clear an M3 screw, and are positioned in a square with 100mm sides, measured from the center of each hole. 
-
+![Base View](https://github.com/kk6axq/CLMC/raw/master/media/Base%20Isometric%20View.PNG)
 **Base drawing:**
 
 ![Hole Pattern](https://github.com/kk6axq/CLMC/raw/master/media/Hole%20Pattern.PNG)
